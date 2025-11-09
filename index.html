@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>지뢰찾기+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="menu">
+    <h1>지뢰찾기+</h1>
+    <label>난이도:
+      <select id="difficulty">
+        <option value="easy">쉬움 (8x8)</option>
+        <option value="medium">중간 (12x12)</option>
+        <option value="hard">어려움 (16x16)</option>
+      </select>
+    </label>
+    <label>모드:
+      <select id="mode">
+        <option value="normal">기본</option>
+        <option value="multi">다중 지뢰</option>
+        <option value="moving">이동 지뢰</option>
+        <option value="pointer">포인터 감지</option>
+      </select>
+    </label>
+    <button id="startBtn">게임 시작</button>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="mineCount">💣 0</div>
+    <div id="timer">⏱ 0s</div>
+  </div>
+
+  <div id="game"></div>
+  <div id="pointerInfo" class="hidden">주변 지뢰: 0</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
